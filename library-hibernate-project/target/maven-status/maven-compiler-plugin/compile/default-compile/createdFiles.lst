@@ -1,0 +1,4 @@
+com\example\app\MainApp.class
+com\example\util\HibernateUtil.class
+com\example\entity\Library.class
+com\example\dao\LibraryDAO.class
